@@ -1,0 +1,32 @@
+{
+  "opportunity_id": "",
+  "research_run_id": "",
+  "company": "",
+  "role": "",
+  "slug": "",
+  "canonical_apply_url": "",
+  "discovery_urls": [],
+  "source_type": "",
+  "location": "",
+  "work_model": "",
+  "employment_type": "",
+  "compensation": {
+    "value": "",
+    "currency": "",
+    "disclosed": false
+  },
+  "posting_status": "uncertain",
+  "date_found": "",
+  "last_verified": "",
+  "posting_date": "",
+  "brief_fit": {
+    "classification": "watchlist",
+    "summary": "",
+    "priority_matches": [],
+    "tradeoffs": [],
+    "risks_or_unknowns": [],
+    "career_evidence_refs": []
+  },
+  "related_opportunity_ids": [],
+  "posting_snapshot_path": "job-posting.md"
+}

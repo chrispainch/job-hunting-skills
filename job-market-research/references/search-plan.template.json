@@ -1,0 +1,36 @@
+{
+  "run_id": "",
+  "created_at": "",
+  "search_profile_version": null,
+  "session_overrides": [],
+  "mode": "async_deep_research",
+  "hard_filters": [],
+  "exception_policy": "exclude_required_constraint_failures",
+  "strategy_layers": [],
+  "query_families": [],
+  "source_priority": [],
+  "coverage": {
+    "goal": "high",
+    "sources_in_scope": [],
+    "time_window": "current postings",
+    "target_company_scope": []
+  },
+  "cost_policy": {
+    "approach": "progressive_filtering",
+    "discovery_limit": 200,
+    "verification_limit": 40,
+    "deep_analysis_limit": 12
+  },
+  "ranking_policy": {
+    "required_constraint_handling": "exclude",
+    "primary_dimensions": [
+      "high_priority_fit",
+      "career_evidence_alignment",
+      "source_quality_and_recency"
+    ]
+  },
+  "stop_condition": {
+    "minimum_verified_high_fit_roles": 10,
+    "or_exhaust_selected_sources": true
+  }
+}

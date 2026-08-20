@@ -1,0 +1,46 @@
+{
+  "profile_version": 1,
+  "created_at": "",
+  "last_confirmed": "",
+  "target_direction": {
+    "primary_titles": [],
+    "adjacent_titles": [],
+    "seniority": "",
+    "scope_preferences": [],
+    "pivot_narrative": ""
+  },
+  "constraints": {
+    "work_authorization": { "value": "", "priority": "required" },
+    "location_and_work_model": { "value": "", "priority": "required" },
+    "employment_type": { "value": [], "priority": "required" },
+    "language_requirements": { "value": [], "priority": "required" },
+    "compensation": {
+      "minimum": null,
+      "target": null,
+      "currency": "",
+      "disclosure_policy": "unknown_ok",
+      "priority": "high"
+    },
+    "exclusions": []
+  },
+  "employer_preferences": {
+    "industries": [],
+    "company_stage_or_size": [],
+    "mission_or_values": [],
+    "target_companies": [],
+    "avoid_companies": []
+  },
+  "search_preferences": {
+    "urgency": "",
+    "selectivity": "",
+    "networking_appetite": "",
+    "source_priorities": [],
+    "research_mode": "async_deep_research"
+  },
+  "positioning": {
+    "career_strengths_to_test": [],
+    "career_source_refs": []
+  },
+  "tradeoffs": [],
+  "user_confirmed_summary": ""
+}

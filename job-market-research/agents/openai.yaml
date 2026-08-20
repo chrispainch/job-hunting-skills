@@ -1,0 +1,7 @@
+interface:
+  display_name: "Job Market Research"
+  short_description: "Research and rank verified job opportunities"
+  default_prompt: "Use $job-market-research to build or confirm my search brief, deeply research the market, and return verified roles."
+
+policy:
+  allow_implicit_invocation: true
